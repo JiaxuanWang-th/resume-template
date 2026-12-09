@@ -1,80 +1,85 @@
 % !TEX program = xelatex
 
 \documentclass{resume}
-%\usepackage{zh_CN-Adobefonts_external} % Simplified Chinese Support using external fonts (./fonts/zh_CN-Adobe/)
-%\usepackage{zh_CN-Adobefonts_internal} % Simplified Chinese Support using system fonts
+% tighter section spacing so everything fits on one page
+\titlespacing*{\section}{0cm}{*1.3}{*1.2}
+\titlespacing*{\subsection}{0cm}{*1.2}{*0.4}
+\geometry{top=0.55in, bottom=0.5in}
+\renewcommand{\role}[2]{{\par \textit{#1} ~ #2 \par}\vspace{0.3ex}}
 
 \begin{document}
 \pagenumbering{gobble} % suppress displaying page number
 
-\name{Bin Yuan}
+\name{Jiaxuan Wang}
 
 \basicInfo{
-  \email{yuanbin2014@gmail.com} \textperiodcentered\ 
-  \phone{(+86) 131-221-87xxx} \textperiodcentered\ 
-  \linkedin[billryan8]{https://www.linkedin.com/in/billryan8}}
+  \email{wang-jx24@mails.tsinghua.edu.cn} \textperiodcentered\
+  \github[JiaxuanWang-th]{https://github.com/JiaxuanWang-th} \textperiodcentered\
+  \homepage{https://jiaxuanwang-th.github.io/}}
 
 \section{\faGraduationCap\ Education}
-\datedsubsection{\textbf{Shanghai Jiao Tong University (SJTU)}, Shanghai, China}{2013 -- Present}
-\textit{Master student} in Electronics Engineering (EE), expected March 2016
-\datedsubsection{\textbf{Xidian University}, Shaanxi, China}{2009 -- 2013}
-\textit{B.S.} in Electronics Engineering (EE)
-
-\section{\faUsers\ Experience}
-\datedsubsection{\textbf{FLAG Inc.} California, America}{2012 -- Present}
-\role{Summer Intern}{Manager: xxx}
-Brief introduction: xxx.
+\datedsubsection{\textbf{Tsinghua University}, Beijing, China}{2024 -- 2028 (expected)}
+\textit{B.S. in Computer Science and Technology}, Junior \hfill GPA: 3.9 / 4.0, Rank: 7/168
 \begin{itemize}
-  \item Implemented xxx feature
-  \item Optimized xxx 5\%
-  \item xxx
+  \item Exchange Student, University of Washington, Autumn Quarter 2026
 \end{itemize}
 
-\datedsubsection{\textbf{xxx Projects}}{Jan. 2015 -- Present}
-\role{C, Python, Django, Linux}{Individual Projects, collaborated with xxx}
-Brief introduction: xxx
+\section{\faUsers\ Research Experience}
+\datedsubsection{\textbf{RAIVN Lab, University of Washington}}{Sep. 2026 -- Present}
+\role{Research Intern}{Advisor: Prof. Ranjay Krishna, Dr. Weikai Huang}
 \begin{itemize}
-  \item Implemented xxx feature
-  \item Optimized xxx 5\%
-  \item xxx
+  \item \textbf{Possession} (first author, under review): A whole-body controller trained only on generated humanoids
+    that transfers zero-shot to unseen robots: 65.4\% success on 11 commercial humanoids in simulation and
+    94.6\% on unseen motions on a real AgiBot X2.
+  \item \textbf{Embodied Sketchpad} (under review): A harness that ties a VLM robot agent's intermediate results
+    to their source state, so they are reused while valid and recomputed when actions make them stale.
 \end{itemize}
 
-\datedsubsection{\textbf{\LaTeX\ résumé template}}{May. 2015 -- Present}
-\role{\LaTeX, Maintainer}{Individual Projects}
-An elegant \LaTeX\ résumé template, https://github.com/billryan/resume
+\datedsubsection{\textbf{MARS Lab, Tsinghua University}}{Nov. 2025 -- Present}
+\role{Research Intern, Humanoid Robot Locomotion}{Advisor: Prof. Hang Zhao, Dr. Shaoting Zhu}
 \begin{itemize}
-  \item Easy to be further customized or extended
-  \item Full support for unicode characters (e.g. CJK) with \XeLaTeX\
-  \item FontAwesome 4.5.0 support
+  \item \textbf{TTT-Parkour} (Project, arXiv:2602.02331): Rapid test-time training for perceptive humanoid parkour
+    over complex terrains. Accepted to \textbf{CoRL 2026}. Extensive hands-on hardware experience with the Unitree G1.
+  \item \textbf{Generalist-Parkour}: A specialize-then-consolidate approach that distills per-course experts into one
+    generalist humanoid parkour policy. Accepted to the \textbf{Sim2Real2Field} and \textbf{WEBP} workshops at CoRL 2026.
 \end{itemize}
 
-% Reference Test
-%\datedsubsection{\textbf{Paper Title\cite{zaharia2012resilient}}}{May. 2015}
-%An xxx optimized for xxx\cite{verma2015large}
-%\begin{itemize}
-%  \item main contribution
-%\end{itemize}
-
-\section{\faCogs\ Skills}
-\begin{itemize}[parsep=0.5ex]
-  \item Programming Languages: C == Python > C++ > Java
-  \item Platform: Linux
-  \item Development: Web, xxx
+\datedsubsection{\textbf{School of Software, Tsinghua University}}{Jul. 2025 -- Oct. 2025}
+\role{Research Intern, 3D Vision \& Generative Models}{Advisor: Prof. Yushen Liu, Dr. Weiqi Zhang}
+\begin{itemize}
+  \item Investigated diffusion models for 3D part assembly; built foundations in 3D vision and generative pipelines.
 \end{itemize}
 
-\section{\faHeartO\ Honors and Awards}
-\datedline{\textit{\nth{1} Prize}, Award on xxx }{Jun. 2013}
-\datedline{Other awards}{2015}
-
-\section{\faInfo\ Miscellaneous}
-\begin{itemize}[parsep=0.5ex]
-  \item Blog: http://your.blog.me
-  \item GitHub: https://github.com/username
-  \item Languages: English - Fluent, Mandarin - Native speaker
+\section{\faBook\ Publications \hfill {\normalfont\footnotesize $^{*\dagger}$ Equal contribution}}
+\begin{itemize}[parsep=0.3ex]
+  \item \textbf{Jiaxuan Wang}, Weikai Huang, Shaoxuan Li, Taoyang Jia, Yuxuan Li, Donovan Clay, Jason Ren,
+    Ranjay Krishna. \textbf{Possession: Learning a Transferable Kinematics-to-Dynamics Mapping for
+    Zero-Shot Humanoid Tracking.} \textit{Under review}, 2026.
+  \item Shaoxuan Li, Benlin Liu, Zixian Ma, \textbf{Jiaxuan Wang}, Jiawei Gu, Linjie Li, Qingle Liu, Max Argus,
+    Weikai Huang, Ranjay Krishna. \textbf{Embodied Sketchpad: Managing Intermediate Computations in
+    Dynamic Environments.} \textit{Under review}, 2026.
+  \item Shaoting Zhu$^*$, Baijun Ye$^*$, \textbf{Jiaxuan Wang}$^\dagger$, Jiakang Chen$^\dagger$, Ziwen Zhuang,
+    Linzhan Mou, Runhan Huang, Hang Zhao$^\ddagger$. \textbf{TTT-Parkour: Rapid Test-Time Training for
+    Perceptive Robot Parkour.} \textit{Conference on Robot Learning (CoRL)}, 2026.
+    \href{https://arxiv.org/pdf/2602.02331.pdf}{[PDF]} \href{https://ttt-parkour.github.io}{[Project]}
+  \item Jiakang Chen$^*$, \textbf{Jiaxuan Wang}$^*$, Hongyu Zhao$^\dagger$, Nian Shen$^\dagger$, Chuan Qin,
+    Shaoting Zhu$^\ddagger$, Hang Zhao$^\ddagger$. \textbf{Generalist-Parkour: One Policy for Extreme Humanoid
+    Parkour.} \textit{Sim2Real2Field Workshop, CoRL}, 2026; \textit{Workshop on Everything Beneath the Policy
+    (WEBP), CoRL}, 2026. \href{https://www.alphaxiv.org/abs/2611.generalist-parkour}{[alphaXiv]}
+    \href{https://openreview.net/pdf?id=wZHmhWKEeX}{[PDF]}
 \end{itemize}
 
-%% Reference
-%\newpage
-%\bibliographystyle{IEEETran}
-%\bibliography{mycite}
+\section{\faCogs\ Skills \& Miscellaneous}
+\begin{itemize}[parsep=0.3ex]
+  \item Programming \& Tools: Python, C++, PyTorch, Bash, Git, \LaTeX
+  \item 3D Tools \& Simulation: MeshLab, CloudCompare, Blender, Isaac Lab, InstinctLab
+  \item Research Interests: Humanoid locomotion, loco-manipulation, VLA, and behavior foundation models
+  \item Languages: English (TOEFL iBT: 5.0/6.0), Mandarin (Native)
+\end{itemize}
+
+\section{\faTrophy\ Honors \& Awards}
+\datedline{Reviewer, Sim2Real2Field Workshop, CoRL 2026}{2026}
+\datedline{Technology Innovation Scholarship, Tsinghua University}{2026}
+\datedline{Academic Excellence Scholarship, Tsinghua University}{2025}
+
 \end{document}
